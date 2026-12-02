@@ -1,6 +1,6 @@
 cask "aagedal-media-converter" do
-  version "4.7.0"
-  sha256 "ae186477e84945ff5ac8d28c84049c54c582efc2a8437d11a14463e0d1e6b328"
+  version "4.8.0"
+  sha256 "2f3263cd5ea7d239cf35e27449d0687bf353145132b9cb40f6ab7f236dc4a5bb"
 
   url "https://github.com/aagedal/Aagedal-Media-Converter/releases/download/#{version}/Aagedal_Media_Converter_#{version.dots_to_hyphens}.zip"
   name "Aagedal Media Converter"
