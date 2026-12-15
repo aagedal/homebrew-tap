@@ -1,6 +1,6 @@
 cask "helium-neo" do
-  version "0.22.1.1"
-  sha256 "a44ee45e1d32eea2d32ed69e6ab4ee32bf154d6e6b8c53e46b6d526646063223"
+  version "0.23.0.1"
+  sha256 "4ffea110fde29be90741b4daa42091a6ef2efa781a07af7989acbc6abc540654"
 
   url "https://github.com/aagedal/helium/releases/download/v#{version}-neo/Helium-Neo-#{version}-macOS-arm64-signed.dmg"
   name "Helium Neo"
